@@ -3,115 +3,129 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#ebe9e3">
-  <meta name="description" content="Tong Yu creates interactive experiences across data sonification, musical composition, embodied interaction, and HCI research.">
-  <title>Tong Yu | Sound, Interaction & Research</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#faf9f6">
+  <meta name="description" content="Tong Yu, interaction designer and researcher. Public services, accessibility, data sonification and embodied interaction.">
+  <title>Tong Yu — Interaction Designer &amp; Researcher</title>
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="css/portfolio.css">
+  <script defer src="js/loop.js"></script>
+  <script defer src="js/projects.js"></script>
+  <script defer src="js/portfolio.js"></script>
 </head>
-<body>
+<body id="top">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header">
-    <a class="brand" href="#top">TONG YU<span class="brand-mark">↗</span></a>
-    <nav aria-label="Main navigation">
-      <a href="#work">Work</a><a href="#practice">Practice</a><a href="#about">About</a><a href="#contact">Contact</a>
-    </nav>
-    <span class="header-index">PORTFOLIO / 2026</span>
+  <header class="wrap">
+    <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="34" height="34">Tong Yu</a>
+    <nav aria-label="Main"><a href="#work">Work</a><a href="#research">Research</a><a href="#about">About</a></nav>
+    <a class="pill" href="mailto:aiyurugtong@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
   </header>
-  <main id="main">
-    <section class="hero section-shell" id="top">
-      <div class="hero-topline">
-        <span>RESEARCH × CREATIVE PRACTICE</span>
-      </div>
-      <div class="hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">HCI RESEARCHER</p>
-          <h1><span>Turning data into <em>music.</em></span>
-            <span>Making interaction <em>heard.</em></span></h1>
-          <p class="hero-intro">I’m Tong Yu. I design experiences that make information audible and interactive. My work brings together composition, creative technology, and human-centred research.</p>
-          <div class="hero-actions">
-            <a class="button button-dark" href="#work">Explore selected work</a>
-            <a class="text-link" href="#about">Read my story</a>
+  <main id="main" class="wrap">
+    <div id="home">
+      <section class="intro">
+        <div>
+          <h1>Interaction designer<br>&amp; <em>researcher.</em></h1>
+          <p>I’m Tong Yu. I build and test interfaces for public services, accessible media and data exploration, from a cyclist’s handlebars to a museum floor.</p>
+          <a class="jump" href="#work"><span aria-hidden="true">↓</span>Explore work</a>
+        </div>
+        <figure class="sculpture">
+          <canvas aria-label="Blue wire sculpture. Drag or use the arrow keys to rotate. Press Home to reset." tabindex="0" role="img"></canvas>
+          <figcaption><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M10 1v18M1 10h18M7 4l3-3 3 3m0 12-3 3-3-3M4 7l-3 3 3 3m12 0 3-3-3-3"/></svg>Drag to rotate</figcaption>
+        </figure>
+      </section>
+      <section id="work">
+        <div class="bar">
+          <h2>Selected work<sup id="count">06</sup></h2>
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button type="button" aria-pressed="true">All</button>
+            <button type="button" aria-pressed="false">Civic</button>
+            <button type="button" aria-pressed="false">Human–AI</button>
+            <button type="button" aria-pressed="false">Data &amp; sound</button>
+            <button type="button" aria-pressed="false">Physical</button>
           </div>
         </div>
-        <figure class="hero-photo">
-          <img src="tong-yu-portrait.jpg" alt="Tong Yu by a waterfront at night" fetchpriority="high">
-        </figure>
-      </div>
-      <div class="hero-bottom">
-        <span>MUSICAL DATA EXPLORATION</span>
-        <span>EMBODIED INTERACTION</span>
-        <span>ACCESSIBLE MEDIA</span>
-      </div>
-    </section>
-
-    <section class="work section-shell" id="work">
-      <div class="section-heading"><div><p class="section-kicker">01 / SELECTED WORK</p><h2>Projects in <em>focus.</em></h2></div><p class="heading-note">A selection spanning sound, interaction, and human-centred research.</p></div>
-      <article class="feature project" id="compose-with-the-sdgs">
-        <figure class="project-figure">
-          <a class="portfolio-media" href="compose-with-the-sdgs.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Compose with the SDGs prototype showing the country map, goal selection and music staff">
-            <img src="compose-with-the-sdgs.webp" width="1913" height="1007" alt="Compose with the SDGs prototype showing the country map, goal selection and music staff" loading="lazy" decoding="async">
-          </a>
-          <figcaption>Prototype interface with a country map, goal selector, and musical staff.</figcaption>
-        </figure>
-        <div class="project-content"><p class="project-meta">01 <span>·</span> INTERACTIVE COMPOSITION / 17 SDGS</p><h3>Compose with<br>the SDGs</h3><p class="project-lead">The paper examines how composing music with Sustainable Development Goal data shapes the way people explore it.</p><p class="project-body">An interactive web prototype for exploring data across all 17 Sustainable Development Goals. People select goals and places on a map, then shape the resulting notes on a musical staff. Each goal has its own instrument, while data values determine pitch. Listeners can play, rearrange, and save a composition.</p><div class="project-facts"><div><span>MY ROLE</span><p>Web design & development; user evaluation; report contributions</p></div><div><span>METHODS</span><p>Map interaction · Web Audio API & Tone.js · User study</p></div></div><p class="project-availability">Interactive prototype and user study materials available on request.</p><p class="section-kicker">Accepted at the International Conference on Auditory Display (ICAD 2026)</p></div>
-      </article>
-      <article class="research-note" id="jnd-paper" aria-labelledby="jnd-paper-title">
-        <p class="section-kicker">RESEARCH PAPER</p>
+        <noscript>Please enable JavaScript to open the six interactive case studies.</noscript>
+        <div id="grid"></div>
+        <span class="sr" id="status" role="status"></span>
+      </section>
+      <section id="research">
+        <h2>Papers &amp; other projects</h2>
+        <details>
+          <summary><small>HCII 2027 · Paper proposal accepted</small>AI feedback on drafts for accessible image descriptions</summary>
+          <p>Tong Yu · Universal Access in Human-Computer Interaction</p>
+          <p>Exploring How AI Feedback on Drafts Shapes Content Creators’ Workload and Experience in Writing Image Descriptions for Blind and Low-Vision Users</p>
+          <a class="line" href="#accessible-descriptions">View the thesis study ↗</a>
+        </details>
+        <details>
+          <summary><small>ICAD 2026 · Full paper accepted</small>Compose with the SDGs</summary>
+          <p>Tong Yu &amp; Maurizio Berta · International Conference on Auditory Display</p>
+          <p>Compose with the SDGs: A Creative Sonification Tool for Sustainable Development Goal Data Engagement</p>
+          <a class="line" href="#compose-with-the-sdgs">Try the sound mapping ↗</a>
+        </details>
+        <details id="jnd-paper">
+          <summary><small>ICAD 2026 · Full paper accepted</small>Optimal pitch mapping for sonification</summary>
+          <p>Tong Yu &amp; Lantian Zhang · International Conference on Auditory Display</p>
+          <p>Optimal Pitch Mapping for Parameter Mapping Sonification under Just-Noticeable Difference Constraints</p>
+          <p>When adjacent data values sound alike, what detail can a designer preserve? We calculated how many pitches fit a chosen range at a minimum audible interval. If there are too many values, we group neighbours before optimising the spacing. We compared mappings on synthetic datasets. A listening study would be a separate test.</p>
+        </details>
+        <details>
+          <summary><small>KTH · 2025–26 · Team research</small>Faces in social robotics</summary>
+          <p>Does a realistic or cartoon-like face change the experience of talking with a robot? I contributed to a randomised study with 14 participants using Furhat and a language model. We examined loneliness and perceived interaction quality through ULS-8, selected Godspeed measures, conversation logs and interviews.</p>
+        </details>
+      </section>
+      <section class="split" id="about">
+        <img src="assets/tong-yu-portrait.jpg" loading="lazy" alt="Tong Yu by a city waterfront at night">
         <div>
-          <h3 id="jnd-paper-title">Optimal Pitch Mapping for Parameter Mapping Sonification under Just-Noticeable Difference Constraints</h3>
-          <p class="section-kicker">Accepted at the International Conference on Auditory Display (ICAD 2026)</p>
-          <p>How can we turn data into sound while keeping small differences audible? Using simulated data, we tested a mapping that sets a minimum pitch gap based on the just-noticeable difference (JND) and preserves the relative spacing between values as closely as possible.</p>
+          <h2>About me</h2>
+          <p>I first encountered service design from inside public administration. At Harqin Banner Tax Service, I worked on tax relief for people with disabilities and small businesses, and trained local offices and enterprises.</p>
+          <p>Later, as a systems analyst, I translated policy into interface flows for China’s national electronic invoicing platform. Today I bring those two perspectives to my research. When an interface simplifies a rule, I want to know whose experience it leaves out and who can correct it.</p>
+          <p>I hold an MSc in Interactive Media Technology from KTH Royal Institute of Technology, an international MBA from Renmin University of China and a BEng in Network Engineering from Qingdao University.</p>
+          <a class="line" href="mailto:aiyurugtong@gmail.com">aiyurugtong@gmail.com ↗</a>
         </div>
-      </article>
-      <article class="feature project project-reverse" id="echo-of-action">
-        <figure class="project-figure">
-          <a class="portfolio-media" href="echo-of-action.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Purple-lit installation with three planets projected across a curved wall">
-            <img src="echo-of-action.webp" width="1600" height="1200" alt="Purple-lit installation with three planets projected across a curved wall" loading="lazy" decoding="async">
-          </a>
-          <figcaption>Installation view at Tekniska Museet, NAVET Student Festival 2025.</figcaption>
-        </figure>
-        <div class="project-content"><p class="project-meta">02 <span>·</span> INTERACTIVE INSTALLATION / 2025</p><h3>Echo of Action</h3><p class="project-lead">An installation where movement becomes an audiovisual decision.</p><p class="project-body">Visitors use body gestures to navigate a speculative narrative about space resource extraction. Built with Unity and MediaPipe, the work was exhibited at the NAVET Student Festival at Tekniska Museet in 2025.</p><div class="project-facts"><div><span>MY ROLE</span><p>Concept, narrative, gesture interaction, implementation & evaluation</p></div><div><span>FORMAT</span><p>Embodied installation · Multimodal interaction · User study</p></div></div><div class="action-row"><a class="project-action" href="https://youtu.be/4AFU7MAPwu8" target="_blank" rel="noopener noreferrer">Watch demo <span>↗</span></a><a class="project-action secondary" href="https://www.kth.se/sv/navet/for-students/navet-student-festival/selected-projects-navet-student-festival-2025-1.1424702" target="_blank" rel="noopener noreferrer">Festival programme</a></div></div>
-      </article>
-      <div class="more-work">
-        <div class="more-work-heading"><p class="section-kicker">ALSO IN THE ARCHIVE</p></div>
-        <div class="archive-grid">
-          <article class="archive-card">
-            <figure class="project-figure">
-              <a class="portfolio-media" href="studyability-map.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Studyability Map interface with a world map, university list, and comparison charts">
-                <img src="studyability-map.webp" width="1450" height="755" alt="Studyability Map interface with a world map, university list, and comparison charts" loading="lazy" decoding="async">
-              </a>
-              <figcaption>University comparison interface.</figcaption>
-            </figure>
-            <span class="archive-type">DATA VISUALIZATION / HCI</span>
-            <h3>Studyability Map</h3>
-            <p>An interactive map that helps prospective students compare universities by tuition, living costs, rankings, and other criteria.</p>
-            <a class="project-action" href="https://youtu.be/S9D8J1vjjhs" target="_blank" rel="noopener noreferrer">Watch the demo</a>
-          </article>
-          <article class="archive-card">
-            <figure class="project-figure">
-              <a class="portfolio-media" href="commuticate.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Commuticate handlebar prototype beside a laptop displaying the app">
-                <img src="commuticate.webp" width="1200" height="900" alt="Commuticate handlebar prototype beside a laptop displaying the app" loading="lazy" decoding="async">
-              </a>
-              <figcaption>Handlebar prototype and companion app.</figcaption>
-            </figure>
-            <span class="archive-type">INTERACTION DESIGN / PROTOTYPE</span>
-            <h3>Commuticate</h3>
-            <p>A low-distraction cycling safety concept pairing a handlebar prototype with a mobile interface.</p>
-            <a class="project-action" href="https://www.figma.com/proto/ViSprk1YdK0ijK5poHEFrI/Group12-Commuticate?node-id=322-187&p=f&t=sl9HyMudyGKZyND1-1&scaling=scale-down&content-scaling=fixed&page-id=266%3A18&starting-point-node-id=322%3A187" target="_blank" rel="noopener noreferrer">Explore the Figma prototype</a>
-          </article>
+      </section>
+    </div>
+    <article id="case" hidden></article>
+    <template id="service-demo">
+      <section class="service sound">
+        <div class="eyebrow">Portfolio sketch · Fictional workflow</div>
+        <h3>Correcting an invoice</h3>
+        <p>Imagine a service that requires the original reference for a correction. What happens when that reference is missing? Try continuing, then fix the draft. This example uses invented records and runs locally.</p>
+        <div class="sandbox">
+          <div>
+            <h4>Request a correction</h4>
+            <p>Draft 04 · Update the billing address</p>
+            <label for="reference">Original invoice</label>
+            <select id="reference" aria-describedby="hint">
+              <option value="">Choose a record</option>
+              <option value="A15">A15 · 10 March</option>
+              <option value="A16">A16 · 12 March</option>
+            </select>
+            <span id="hint" role="alert"></span>
+            <button class="pill" id="review">Continue to review →</button>
+          </div>
+          <div aria-live="polite">
+            <div class="eyebrow">Design decision</div>
+            <h4 id="state">Keep context visible</h4>
+            <p id="reason">Show the saved reason for the correction alongside the record picker so the applicant knows which draft they’re editing.</p>
+          </div>
         </div>
-      </div>
-    </section>
-
-    <section class="practice section-shell" id="practice"><div class="practice-title"><p class="section-kicker">02 / PRACTICE</p><h2>Between inquiry<br>and <em>experience.</em></h2></div><div class="practice-list"><div class="practice-item"><span>01</span><div><h3>Listen to information</h3><p>Designing sound mappings that let people encounter patterns, differences, and uncertainty in data.</p></div></div><div class="practice-item"><span>02</span><div><h3>Move through a story</h3><p>Using embodied interaction and audiovisual feedback to turn spectators into participants.</p></div></div><div class="practice-item"><span>03</span><div><h3>Study the experience</h3><p>Bringing interviews, observation, and evaluation into the creative process to understand what the work communicates.</p></div></div></div></section>
-
-    <section class="about section-shell" id="about"><div class="about-copy"><p class="section-kicker">03 / ABOUT</p><h2>A researcher with<br>a maker’s <em>instinct.</em></h2><p>I’m a master’s student in Interactive Media Technology at KTH Royal Institute of Technology. My work crosses HCI research, creative coding, and inclusive design, with a growing focus on music and sound as ways to explore information and experience.</p><p>Before this, I worked in public administration and systems analysis. That path gave me a lasting interest in how people navigate complex systems. I want to make those systems more understandable through design.</p><p>My current research also examines AI-assisted alt-text authoring for blind and low-vision users, including reliance behaviour and mental models.</p><div class="about-tags"><span>KTH</span><span>HCI + SOUND</span><span>CREATIVE TECHNOLOGY</span></div></div></section>
-    <section class="contact section-shell" id="contact"><p class="section-kicker">04 / CONTACT</p><h2>Let’s make something<br><em>worth sensing.</em></h2><p>Open to conversations around PhD research, sound and interactive media, and thoughtful collaborations.</p><a class="contact-button" href="mailto:aiyurugtong@gmail.com">Get in touch <span>↗</span></a></section>
+      </section>
+    </template>
+    <template id="ratings">
+      <figure class="ratings">
+        <figcaption>Median workload ratings <small>12 participants · 7-point scale</small></figcaption>
+        <table>
+          <thead><tr><th>Measure</th><th>Unaided</th><th>With AI</th><th>p-value</th></tr></thead>
+          <tbody>
+            <tr><th>Mental demand</th><td>3.67</td><td>3.83</td><td>.127</td></tr>
+            <tr class="sig"><th>Time pressure</th><td>2.50</td><td>2.83</td><td>.021</td></tr>
+            <tr><th>Effort</th><td>3.67</td><td>4.50</td><td>.070</td></tr>
+            <tr class="sig"><th>Frustration</th><td>2.67</td><td>3.00</td><td>.033</td></tr>
+          </tbody>
+        </table>
+        <p>Within-participant comparisons using Wilcoxon signed-rank tests. Higher ratings indicate greater workload.</p>
+      </figure>
+    </template>
   </main>
-  <footer class="site-footer section-shell"><span>© 2026 TONG YU</span><span>SOUND · INTERACTION · RESEARCH</span><a href="#top">BACK TO TOP ↑</a></footer>
-  <script src="main.js"></script>
+  <footer class="wrap" id="contact"><span>© 2026 Tong Yu</span><a href="mailto:aiyurugtong@gmail.com">Email ↗</a><a href="#top">Back to top ↑</a></footer>
 </body>
 </html>
